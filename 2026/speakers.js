@@ -12,6 +12,7 @@ window.conferenceSpeakers = [
 
 window.conferenceSpeakers.unshift({
   name: '유저스틴',
+  slides: 'https://github.com/justinyoo/dotnetconf2026-seoul-keynote',
   title: '더 빠르게, 더 안전하게, 더 똑똑하게: .NET 11',
   description: '11월 10일, .NET 11이 출시됐습니다. 글로벌 .NET Conf 2026에서 소개된 여러 신기능 중 주목할 만한 다섯 가지를 골라 서울에서 다시 풀어 냅니다. 가벼워진 dotnet CLI와 파일 하나로 시작하는 C#, 컴파일러가 빠진 경우를 잡아 주는 C# 15 유니온 타입, GitHub Copilot과 함께하는 앱 현대화, 그리고 AI 앱과 에이전트까지. .NET 11이 개발을 어떻게 더 빠르게, 더 안전하게, 더 똑똑하게 만드는지 직접 확인해 보세요.',
   image: 'assets/justin-user.png',
